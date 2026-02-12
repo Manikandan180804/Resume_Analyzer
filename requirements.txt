@@ -1,0 +1,7 @@
+streamlit
+spacy
+scikit-learn
+pymupdf
+python-docx
+pandas
+numpy
